@@ -1,0 +1,15 @@
+Net Sales = SUM(FactSales[net_sales])
+
+Gross Profit = SUM(FactSales[gross_profit])
+
+Gross Margin % =
+DIVIDE([Gross Profit], [Net Sales], 0)
+
+Total Orders =
+DISTINCTCOUNT(FactSales[sale_id])
+
+Average Order Value =
+DIVIDE([Net Sales], [Total Orders], 0)
+
+Net Sales YTD =
+TOTALYTD([Net Sales], 'Date'[Date])
